@@ -151,3 +151,23 @@ button:hover{
         opacity:1;
     }
 }
+
+/* Scroll mati saat awal */
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#6c5ce7,#a29bfe);
+
+    overflow:hidden;
+
+    padding:20px 0;
+}
+
+/* Scroll aktif setelah tombol ditekan */
+body.scrollAktif{
+    overflow-y:auto;
+    align-items:flex-start;
+}
