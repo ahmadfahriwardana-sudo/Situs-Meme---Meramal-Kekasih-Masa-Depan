@@ -204,3 +204,12 @@ function hitungWanita() {
 
     }
 }
+
+const tombol = document.getElementById("hitung");
+
+tombol.addEventListener("click", () => {
+
+    // Mengaktifkan scroll
+    document.body.classList.add("scrollAktif");
+
+});
